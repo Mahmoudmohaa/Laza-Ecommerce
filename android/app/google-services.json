@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "398719916572",
+    "project_id": "laza-app-fc168",
+    "storage_bucket": "laza-app-fc168.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398719916572:android:7bddb1c457c63f0c535dd9",
+        "android_client_info": {
+          "package_name": "com.example.laza"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsZaq_5kwINEA2Iev_c3zh_DDDBhQqFUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
